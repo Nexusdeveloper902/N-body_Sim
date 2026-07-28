@@ -2,9 +2,13 @@
 
 A real-time N-body gravitational simulation built with Unity and C#. Simulates the gravitational interactions between multiple celestial bodies using Newtonian mechanics, with interactive controls and orbital trajectory prediction.
 
+> **Note:** This is an early prototype built primarily as a learning exercise in N-body simulation. It is not feature-complete or production-ready.
+
 ## Overview
 
 This project is an interactive physics sandbox that models gravitational forces between massive bodies in 3D space. Each body exerts a gravitational pull on every other body according to Newton's law of universal gravitation, creating emergent orbital patterns, slingshot effects, and complex multi-body dynamics.
+
+The simulation is built on Unity's game engine, leveraging its rendering and physics infrastructure while implementing custom N-body calculations in C#.
 
 ## Features
 
